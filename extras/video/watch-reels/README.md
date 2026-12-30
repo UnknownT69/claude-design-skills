@@ -4,6 +4,26 @@ Send Claude an Instagram reel. It watches it, tells you what's in it and why it 
 
 It works for any subject: cooking, fitness, small business, travel, gaming, comedy, teaching. TikToks, YouTube Shorts and video files work too.
 
+## What's new in this version
+
+This is built on [watch-instagram](https://github.com/farzaliyevramil/watch-instagram) by Ramil Farzaliyev. He wrote the original: downloading a reel, finding the cuts, picking the frames and writing the report. watch-reels keeps that and adds:
+
+| | watch-instagram | watch-reels |
+|---|---|---|
+| Plan your own version of a reel | No | Yes, with "steal the format" |
+| Frames per reel, by default | Up to 16 | Up to 40, so quick cuts aren't missed |
+| Pacing figures | Number of cuts | Shot length, cuts in the first 3 seconds, talking speed |
+| Speech and frames | Two separate lists | One timeline |
+| Subtitles file | No | Yes |
+| Several reels at once | No | Yes |
+| Reading a reel through Chrome, with no download | No | Yes, picture only |
+| Setup | Homebrew, a setup script and a model download | Installs itself on the first run |
+| Default speech model | About 1 GB | About 200 MB |
+
+In a test clip with 30 quick shots, the original limit of 16 frames missed nearly half of them. This version caught all 30.
+
+His is still the better pick for difficult audio, because its default speech model is bigger. Here, `--quality small` gets a larger model than the default.
+
 ## What you can ask
 
 Paste a link or attach a video, then say what you want:
@@ -70,10 +90,6 @@ Zip the `watch-reels` folder and upload it to Claude as a skill. Attached videos
 
 If something breaks, open an issue and say which device you used.
 
-## Credit
+## Credit and licence
 
-Built on [watch-instagram](https://github.com/farzaliyevramil/watch-instagram) by Ramil Farzaliyev, who wrote the original download, cut detection and report code. This version adds the format breakdown and scripts, pacing figures, the frame and speech timeline, subtitles, comparing several reels, reading through Chrome, and the one-step setup.
-
-His default speech model is bigger (about 1 GB), so it should hear difficult audio better. Here, `--quality small` gets a larger one than the default.
-
-MIT licence. See [LICENSE](LICENSE), which keeps his notice.
+Original work by Ramil Farzaliyev: [watch-instagram](https://github.com/farzaliyevramil/watch-instagram). MIT licence. See [LICENSE](LICENSE), which keeps his notice.
