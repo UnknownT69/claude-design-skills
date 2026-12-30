@@ -85,7 +85,7 @@ Zip the `watch-reels` folder and upload it to Claude as a skill. Attached videos
 ## Tested so far
 
 - On Linux: video files with speech, music, fast cuts and no sound, and a plain video link.
-- In Chrome on Windows: one real Instagram reel, 36 seconds long, read in about 3 seconds without logging in. The Chrome script has been tidied since then and retested only on sample videos.
+- In Chrome on Windows: two real Instagram reels, one wide and one upright, without logging in. The first, 36 seconds long, was read in about 3 seconds.
 - Not tested yet: downloading from Instagram, and running the script on macOS or Windows.
 
 If something breaks, open an issue and say which device you used.
