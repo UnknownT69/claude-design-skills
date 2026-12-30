@@ -1,4 +1,4 @@
-# Claude Design Skills Pack — 65 skills
+# Claude Design Skills Pack — 66 skills
 
 Curated from the repos behind novitckii.com's "42 Claude Design Skills" list,
 plus Anthropic's official design skills. Sources: anthropics/skills,
@@ -42,6 +42,8 @@ once wastes context and the taste layers contradict each other.
   Relevant to Jarvis-type projects, not websites. Copy individual
   folders in when a project needs them.
 - anthropic-creative/ — brand-guidelines and algorithmic-art.
+- video/ — watch-reels, which lets Claude watch Instagram reels and other
+  short videos. Based on farzaliyevramil/watch-instagram (MIT).
 
 ## Per-project instead of global
 
